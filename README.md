@@ -38,3 +38,10 @@ News uses months rather than claiming individual email receipt dates.
 All four confirmed accepted works appear in News. Other listed works are preprints. No CORE rankings or acceptance statuses were inferred from submission alone.
 
 Personal copy follows the user's provided facts and chosen lighthearted tone.
+
+## Update (November 27, 2026)
+
+- **EACL 2027 Findings.** The machine-generated text detection paper (arXiv:2505.12507) was accepted to the Findings of EACL 2027; the user reports the acceptance as November 17, 2026, shown in News as Nov 2026. It is now listed under the user-provided accepted title `Towards Structurally Graph-Based Explainable Machine-Generated Text Detection`, with the original `LM²otifs` title linked beneath it as the earlier version (same pattern as the KDD entry). arXiv v2 (July 2026) still displays `Towards Structurally Explainable Machine-Generated Text Detection: A Graph-Perspective Framework`. The author list follows arXiv v2, which adds Mo Sha relative to v1. Conference: https://2027.eacl.org/ .
+- **Learning the Missing Derivative** is a November 2026 preprint: https://arxiv.org/abs/2611.16650 .
+- **Singular-Support Fields** is a November 2026 preprint whose arXiv submission is still pending. The PDF is hosted in this repository at `assets/papers/singular-support-fields.pdf`, and the title and PDF links point there. **To do once arXiv announces it:** replace both links in `index.html` (marked with a `TODO` comment) with the arXiv `abs` and `pdf` URLs; the hosted PDF can then be removed.
+- Publications stay in reverse chronological order. Preprints are not announced in News, as before.
